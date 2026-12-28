@@ -123,7 +123,7 @@ C:\DxLib_VC\プロジェクトに追加すべきファイル_VC用
 
 Visual Studioでプログラムを編集するために、まずは下のリンクからプロジェクトファイルをダウンロードしてください。
 
-> ⬇️ **[ここをクリックしてプロジェクトファイルをダウンロード！](./Projectfile.zip)**
+> ⬇️ **[ここをクリックしてプロジェクトファイルをダウンロード！](https://github.com/Ryu-Game/NewGame/releases/download/janken-latest/Janken.zip)**
 >
 > **ダウンロードしたら、ZIPファイルを右クリックして「すべて展開」を選択してください。**
 

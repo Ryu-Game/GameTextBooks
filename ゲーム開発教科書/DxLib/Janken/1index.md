@@ -153,7 +153,7 @@ Visual Studioの詳しい使い方は、第2章で説明します。
 
 ゲームを遊ぶために、まずは下のリンクからゲームデータをダウンロードしてください。
 
->  ⬇️ [ここをクリックしてゲームデータをダウンロード！](./じゃんけんゲーム.zip)
+>  ⬇️ [ここをクリックしてゲームデータをダウンロード！](https://github.com/Ryu-Game/GameData/releases/download/janken-latest/Janken_Release.zip)
 >
 > **ダウンロードしたら、ZIPファイルを右クリックして「すべて展開」を選択してください。**
 
