@@ -1,5 +1,18 @@
 # 第1章 じゃんけんゲームを作ろう！
+<details>
+<summary><span style="font-size: 24px; font-weight: bold;">📚 目次</span></summary>
 
+1. [第1章 じゃんけんゲームを作ろう！](./1index.html)<br>
+2. [第2章 Visual Studio 2026を使ってみよう！](./2VisualStudio.html)<br>
+3. [第3章 C++の基本を学ぼう！](./3C_Plus.html)<br>
+4. [第4章 プレイヤーの手を選ぼう！](./4Player.html)<br>
+5. [第5章 コンピューターの手を決めよう！](./5Computer.html)<br>
+6. [第6章 勝敗を判定しよう！](./6Judge.html)<br>
+7. [第7章 ゲームを改造しよう！](./7Modification.html)
+
+</details>
+
+---
 ## 1-1. プログラミングでゲームを作ろう！
 
 みなさんは、Scratchを使ってゲームを作ったことがありますか？
